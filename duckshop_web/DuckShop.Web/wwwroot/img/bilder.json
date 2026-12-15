@@ -1,0 +1,265 @@
+{
+  "bilder": [
+    {
+      "id": "b-0001",
+      "fil": "hero.png",
+      "beskrivning": "A cosy vintage second-hand rubber duck shop interior, shelves full of yellow rubber ducks, warm string lights, wooden counter, inviting wide banner composition",
+      "taggar": [
+        "duckshop",
+        "webbshop"
+      ],
+      "prompt": "Professional realistic illustration, clean modern editorial style, natural lighting, high detail, neutral light background, no text or letters, no logos. A cosy vintage second-hand rubber duck shop interior, shelves full of yellow rubber ducks, warm string lights, wooden counter, inviting wide banner composition",
+      "modell": "google/gemini-3.1-flash-lite-image",
+      "kostnad_usd": 0.033614,
+      "skapad": "2026-12-14",
+      "upphovsratt": "genererad_ai"
+    },
+    {
+      "id": "b-0002",
+      "fil": "klassisk.png",
+      "beskrivning": "A classic yellow rubber duck, product photo on a clean soft light background, studio lighting, slightly worn vintage look",
+      "taggar": [
+        "klassisk-anka"
+      ],
+      "prompt": "Professional realistic illustration, clean modern editorial style, natural lighting, high detail, neutral light background, no text or letters, no logos. A classic yellow rubber duck, product photo on a clean soft light background, studio lighting, slightly worn vintage look",
+      "modell": "google/gemini-3.1-flash-lite-image",
+      "kostnad_usd": 0.03361225,
+      "skapad": "2026-12-14",
+      "upphovsratt": "genererad_ai"
+    },
+    {
+      "id": "b-0003",
+      "fil": "pirat.png",
+      "beskrivning": "A rubber duck dressed as a pirate with an eyepatch and a tiny bandana, product photo on a clean soft light background, studio lighting",
+      "taggar": [
+        "piratanka"
+      ],
+      "prompt": "Professional realistic illustration, clean modern editorial style, natural lighting, high detail, neutral light background, no text or letters, no logos. A rubber duck dressed as a pirate with an eyepatch and a tiny bandana, product photo on a clean soft light background, studio lighting",
+      "modell": "google/gemini-3.1-flash-lite-image",
+      "kostnad_usd": 0.0336135,
+      "skapad": "2026-12-14",
+      "upphovsratt": "genererad_ai"
+    },
+    {
+      "id": "b-0004",
+      "fil": "gigant.png",
+      "beskrivning": "A giant oversized yellow rubber duck with a small visible crack on one side, product photo on a clean soft light background, studio lighting",
+      "taggar": [
+        "gigantanka"
+      ],
+      "prompt": "Professional realistic illustration, clean modern editorial style, natural lighting, high detail, neutral light background, no text or letters, no logos. A giant oversized yellow rubber duck with a small visible crack on one side, product photo on a clean soft light background, studio lighting",
+      "modell": "google/gemini-3.1-flash-lite-image",
+      "kostnad_usd": 0.03361325,
+      "skapad": "2026-12-14",
+      "upphovsratt": "genererad_ai"
+    },
+    {
+      "id": "b-0005",
+      "fil": "tomte.png",
+      "beskrivning": "A rare vintage rubber duck dressed as Santa Claus with a red hat and white beard, product photo on a clean soft light background, studio lighting",
+      "taggar": [
+        "tomteanka"
+      ],
+      "prompt": "Professional realistic illustration, clean modern editorial style, natural lighting, high detail, neutral light background, no text or letters, no logos. A rare vintage rubber duck dressed as Santa Claus with a red hat and white beard, product photo on a clean soft light background, studio lighting",
+      "modell": "google/gemini-3.1-flash-lite-image",
+      "kostnad_usd": 0.03361375,
+      "skapad": "2026-12-14",
+      "upphovsratt": "genererad_ai"
+    },
+    {
+      "id": "b-0006",
+      "fil": "dack.png",
+      "beskrivning": "A rubber duck made of recycled black car tyre rubber with visible tread pattern texture, product photo on a clean soft light background, studio lighting",
+      "taggar": [
+        "dack"
+      ],
+      "prompt": "Professional realistic illustration, clean modern editorial style, natural lighting, high detail, neutral light background, no text or letters, no logos. A rubber duck made of recycled black car tyre rubber with visible tread pattern texture, product photo on a clean soft light background, studio lighting",
+      "modell": "google/gemini-3.1-flash-lite-image",
+      "kostnad_usd": 0.0336135,
+      "skapad": "2026-12-14",
+      "upphovsratt": "genererad_ai"
+    },
+    {
+      "id": "b-0007",
+      "fil": "dackdjavul.png",
+      "beskrivning": "A rubber duck made of recycled black car tyre rubber with tread texture and small red devil horns and a tiny pitchfork, product photo on a clean soft light background, studio lighting",
+      "taggar": [
+        "dackdjavul"
+      ],
+      "prompt": "Professional realistic illustration, clean modern editorial style, natural lighting, high detail, neutral light background, no text or letters, no logos. A rubber duck made of recycled black car tyre rubber with tread texture and small red devil horns and a tiny pitchfork, product photo on a clean soft light background, studio lighting",
+      "modell": "google/gemini-3.1-flash-lite-image",
+      "kostnad_usd": 0.0336155,
+      "skapad": "2026-12-14",
+      "upphovsratt": "genererad_ai"
+    },
+    {
+      "id": "b-0008",
+      "fil": "glas.png",
+      "beskrivning": "A hand-blown transparent glass duck figurine, clear glass with tiny air bubbles, product photo on a clean soft light background, studio lighting",
+      "taggar": [
+        "glas"
+      ],
+      "prompt": "Professional realistic illustration, clean modern editorial style, natural lighting, high detail, neutral light background, no text or letters, no logos. A hand-blown transparent glass duck figurine, clear glass with tiny air bubbles, product photo on a clean soft light background, studio lighting",
+      "modell": "google/gemini-3.1-flash-lite-image",
+      "kostnad_usd": 0.0336135,
+      "skapad": "2026-12-14",
+      "upphovsratt": "genererad_ai"
+    },
+    {
+      "id": "b-0009",
+      "fil": "glasclown.png",
+      "beskrivning": "A transparent glass duck figurine wearing a tiny colourful clown hat and a red clown nose, product photo on a clean soft light background, studio lighting",
+      "taggar": [
+        "glasclown"
+      ],
+      "prompt": "Professional realistic illustration, clean modern editorial style, natural lighting, high detail, neutral light background, no text or letters, no logos. A transparent glass duck figurine wearing a tiny colourful clown hat and a red clown nose, product photo on a clean soft light background, studio lighting",
+      "modell": "google/gemini-3.1-flash-lite-image",
+      "kostnad_usd": 0.03361375,
+      "skapad": "2026-12-14",
+      "upphovsratt": "genererad_ai"
+    },
+    {
+      "id": "b-0010",
+      "fil": "silver.png",
+      "beskrivning": "A polished sterling silver duck figurine with fine engraved feather details, product photo on a clean soft light background, studio lighting",
+      "taggar": [
+        "silver"
+      ],
+      "prompt": "Professional realistic illustration, clean modern editorial style, natural lighting, high detail, neutral light background, no text or letters, no logos. A polished sterling silver duck figurine with fine engraved feather details, product photo on a clean soft light background, studio lighting",
+      "modell": "google/gemini-3.1-flash-lite-image",
+      "kostnad_usd": 0.0336125,
+      "skapad": "2026-12-14",
+      "upphovsratt": "genererad_ai"
+    },
+    {
+      "id": "b-0011",
+      "fil": "silverdjavul.png",
+      "beskrivning": "A polished sterling silver duck figurine with small devil horns and a pointed tail, product photo on a clean soft light background, studio lighting",
+      "taggar": [
+        "silverdjavul"
+      ],
+      "prompt": "Professional realistic illustration, clean modern editorial style, natural lighting, high detail, neutral light background, no text or letters, no logos. A polished sterling silver duck figurine with small devil horns and a pointed tail, product photo on a clean soft light background, studio lighting",
+      "modell": "google/gemini-3.1-flash-lite-image",
+      "kostnad_usd": 0.03361325,
+      "skapad": "2026-12-14",
+      "upphovsratt": "genererad_ai"
+    },
+    {
+      "id": "b-0012",
+      "fil": "krom.png",
+      "beskrivning": "A mirror-finish chrome duck figurine, bright reflective surface, product photo on a clean soft light background, studio lighting",
+      "taggar": [
+        "krom"
+      ],
+      "prompt": "Professional realistic illustration, clean modern editorial style, natural lighting, high detail, neutral light background, no text or letters, no logos. A mirror-finish chrome duck figurine, bright reflective surface, product photo on a clean soft light background, studio lighting",
+      "modell": "google/gemini-3.1-flash-lite-image",
+      "kostnad_usd": 0.0336125,
+      "skapad": "2026-12-14",
+      "upphovsratt": "genererad_ai"
+    },
+    {
+      "id": "b-0013",
+      "fil": "kromcoder.png",
+      "beskrivning": "A mirror-finish chrome duck figurine wearing small headphones and sitting in front of a tiny laptop, product photo on a clean soft light background, studio lighting",
+      "taggar": [
+        "kromcoder"
+      ],
+      "prompt": "Professional realistic illustration, clean modern editorial style, natural lighting, high detail, neutral light background, no text or letters, no logos. A mirror-finish chrome duck figurine wearing small headphones and sitting in front of a tiny laptop, product photo on a clean soft light background, studio lighting",
+      "modell": "google/gemini-3.1-flash-lite-image",
+      "kostnad_usd": 0.03361425,
+      "skapad": "2026-12-14",
+      "upphovsratt": "genererad_ai"
+    },
+    {
+      "id": "b-0014",
+      "fil": "koppar.png",
+      "beskrivning": "A hand-hammered copper duck figurine with a warm patina, product photo on a clean soft light background, studio lighting",
+      "taggar": [
+        "koppar"
+      ],
+      "prompt": "Professional realistic illustration, clean modern editorial style, natural lighting, high detail, neutral light background, no text or letters, no logos. A hand-hammered copper duck figurine with a warm patina, product photo on a clean soft light background, studio lighting",
+      "modell": "google/gemini-3.1-flash-lite-image",
+      "kostnad_usd": 0.03361275,
+      "skapad": "2026-12-14",
+      "upphovsratt": "genererad_ai"
+    },
+    {
+      "id": "b-0015",
+      "fil": "kopparskurk.png",
+      "beskrivning": "A hammered copper duck figurine wearing a tiny purple suit jacket with green hair and a painted wide grin, villain theme, product photo on a clean soft light background, studio lighting",
+      "taggar": [
+        "kopparskurk"
+      ],
+      "prompt": "Professional realistic illustration, clean modern editorial style, natural lighting, high detail, neutral light background, no text or letters, no logos. A hammered copper duck figurine wearing a tiny purple suit jacket with green hair and a painted wide grin, villain theme, product photo on a clean soft light background, studio lighting",
+      "modell": "google/gemini-3.1-flash-lite-image",
+      "kostnad_usd": 0.03361525,
+      "skapad": "2026-12-14",
+      "upphovsratt": "genererad_ai"
+    },
+    {
+      "id": "b-0016",
+      "fil": "clown.png",
+      "beskrivning": "A yellow rubber duck dressed as a clown with a red nose, rainbow wig and ruffled collar, product photo on a clean soft light background, studio lighting",
+      "taggar": [
+        "clown"
+      ],
+      "prompt": "Professional realistic illustration, clean modern editorial style, natural lighting, high detail, neutral light background, no text or letters, no logos. A yellow rubber duck dressed as a clown with a red nose, rainbow wig and ruffled collar, product photo on a clean soft light background, studio lighting",
+      "modell": "google/gemini-3.1-flash-lite-image",
+      "kostnad_usd": 0.03361425,
+      "skapad": "2026-12-14",
+      "upphovsratt": "genererad_ai"
+    },
+    {
+      "id": "b-0017",
+      "fil": "djavul.png",
+      "beskrivning": "A red rubber duck dressed as a little devil with black horns, a pointed tail and a tiny pitchfork, product photo on a clean soft light background, studio lighting",
+      "taggar": [
+        "djavul"
+      ],
+      "prompt": "Professional realistic illustration, clean modern editorial style, natural lighting, high detail, neutral light background, no text or letters, no logos. A red rubber duck dressed as a little devil with black horns, a pointed tail and a tiny pitchfork, product photo on a clean soft light background, studio lighting",
+      "modell": "google/gemini-3.1-flash-lite-image",
+      "kostnad_usd": 0.033615,
+      "skapad": "2026-12-14",
+      "upphovsratt": "genererad_ai"
+    },
+    {
+      "id": "b-0018",
+      "fil": "kodare.png",
+      "beskrivning": "A yellow rubber duck wearing headphones and round glasses with a tiny laptop with code on the screen, rubber duck debugging theme, product photo on a clean soft light background, studio lighting",
+      "taggar": [
+        "kodare"
+      ],
+      "prompt": "Professional realistic illustration, clean modern editorial style, natural lighting, high detail, neutral light background, no text or letters, no logos. A yellow rubber duck wearing headphones and round glasses with a tiny laptop with code on the screen, rubber duck debugging theme, product photo on a clean soft light background, studio lighting",
+      "modell": "google/gemini-3.1-flash-lite-image",
+      "kostnad_usd": 0.0336155,
+      "skapad": "2026-12-14",
+      "upphovsratt": "genererad_ai"
+    },
+    {
+      "id": "b-0019",
+      "fil": "skurk.png",
+      "beskrivning": "A yellow rubber duck in a purple suit with green hair and a painted wide grin, comic book villain theme, product photo on a clean soft light background, studio lighting",
+      "taggar": [
+        "skurk"
+      ],
+      "prompt": "Professional realistic illustration, clean modern editorial style, natural lighting, high detail, neutral light background, no text or letters, no logos. A yellow rubber duck in a purple suit with green hair and a painted wide grin, comic book villain theme, product photo on a clean soft light background, studio lighting",
+      "modell": "google/gemini-3.1-flash-lite-image",
+      "kostnad_usd": 0.033615,
+      "skapad": "2026-12-14",
+      "upphovsratt": "genererad_ai"
+    },
+    {
+      "id": "b-0020",
+      "fil": "spok.png",
+      "beskrivning": "An evil haunted rubber duck, pale ghostly translucent grey rubber, glowing red eyes, cracked surface, wisps of dark mist around it, spooky, product photo on a dark moody background, studio lighting",
+      "taggar": [
+        "spokanka"
+      ],
+      "prompt": "Professional realistic illustration, clean modern editorial style, natural lighting, high detail, neutral light background, no text or letters, no logos. An evil haunted rubber duck, pale ghostly translucent grey rubber, glowing red eyes, cracked surface, wisps of dark mist around it, spooky, product photo on a dark moody background, studio lighting",
+      "modell": "google/gemini-3.1-flash-lite-image",
+      "kostnad_usd": 0.0336165,
+      "skapad": "2026-12-14",
+      "upphovsratt": "genererad_ai"
+    }
+  ]
+}

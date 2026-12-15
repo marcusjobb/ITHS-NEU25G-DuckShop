@@ -1,0 +1,129 @@
+@page "/"
+@rendermode InteractiveServer
+@inject Cart Cart
+@inject Catalog Catalog
+@inject ShippingCalculator Shipping
+@inject DiscountCalculator Discounts
+
+<PageTitle>Gummiankshopen</PageTitle>
+
+<header class="shop-header">
+    <span class="brand">🦆 Gummiankshopen</span>
+    <span class="tagline">Begagnade gummiankor sedan 1987</span>
+</header>
+
+<section class="hero"><h1>Varje anka har en historia</h1></section>
+
+@if (zoomed is not null)
+{
+    <div class="lightbox" @onclick="() => zoomed = null">
+        <figure @onclick:stopPropagation="true">
+            <button class="close" title="Stäng" @onclick="() => zoomed = null">✕</button>
+            <img src="@zoomed.Image" alt="@zoomed.Product.Name" />
+            <figcaption>
+                <strong>@zoomed.Product.Name</strong> · @zoomed.Material · @zoomed.Product.Price kr
+                · <a href="@zoomed.Image" target="_blank">Öppna originalet i ny flik</a>
+                <button @onclick="() => { Add(zoomed.Product); zoomed = null; }">Lägg i vagnen</button>
+            </figcaption>
+        </figure>
+    </div>
+}
+
+<main class="shop">
+    <section>
+        @if (message is not null)
+        {
+            <div class="alert">@message</div>
+        }
+
+        <div class="chips">
+            <button class="chip @(material is null ? "on" : "")" @onclick="() => material = null">Alla</button>
+            @foreach (var m in Catalog.Materials)
+            {
+                var chosen = m;
+                <button class="chip @(material == chosen ? "on" : "")" @onclick="() => material = chosen">@chosen</button>
+            }
+        </div>
+
+        <div class="grid">
+        @foreach (var item in Visible)
+        {
+            <article class="card">
+                <img src="@item.Image" alt="@item.Product.Name" title="Klicka för att zooma" @onclick="() => zoomed = item" />
+                <div class="body">
+                    <div class="name">@item.Product.Name</div>
+                    <div class="meta"><span class="badge">@item.Material</span> @item.Product.WeightGrams g</div>
+                    <div class="price">@item.Product.Price kr</div>
+                    <button @onclick="() => Add(item.Product)">Lägg i vagnen</button>
+                </div>
+            </article>
+        }
+        </div>
+    </section>
+
+    <aside class="cart">
+        <h2>Kundvagn</h2>
+        @if (Cart.IsEmpty)
+        {
+            <p class="empty">Tom. Lägg en anka i vagnen.</p>
+        }
+        else
+        {
+            @foreach (var item in Cart.Items)
+            {
+                <div class="line">
+                    <span>@item.Product.Name × @item.Quantity</span>
+                    <span>@item.LineTotal kr <button class="ghost" title="Ta bort" @onclick="() => Remove(item.Product)">✕</button></span>
+                </div>
+            }
+
+            <div class="coupon">
+                <input @bind="couponCode" placeholder="Kupongkod, prova JULANKA10" />
+                <button @onclick="ApplyCoupon">Använd</button>
+            </div>
+            @if (couponMessage is not null) { <div class="note">@couponMessage</div> }
+
+            <div class="sums">
+                <div><span>Varor</span><span>@Cart.Subtotal kr</span></div>
+                @if (DiscountAmount > 0)
+                {
+                    <div><span>Rabatt (@coupon!.Code)</span><span>−@DiscountAmount kr</span></div>
+                }
+                <div><span>Frakt</span><span>@(ShippingCost == 0 ? "fri frakt" : $"{ShippingCost} kr")</span></div>
+                <div class="total"><span>Att betala</span><span>@Total kr</span></div>
+            </div>
+            <p class="note">Fri frakt från 500 kr i varor.</p>
+        }
+    </aside>
+</main>
+
+@code {
+    private string? material;
+    private CatalogItem? zoomed;
+
+    private IEnumerable<CatalogItem> Visible => material is null ? Catalog.Items : Catalog.Items.Where(i => i.Material == material);
+    private string couponCode = "";
+    private Coupon? coupon;
+    private string? message;
+    private string? couponMessage;
+
+    // Sidan räknar ingenting själv. Den frågar domänklasserna, som är testade.
+    private decimal DiscountAmount => coupon is null ? 0m : Discounts.Calculate(coupon, Cart.Subtotal, DateOnly.FromDateTime(DateTime.Today));
+    private decimal ShippingCost => Shipping.Calculate(Math.Max(Cart.TotalWeightGrams, 1), Cart.Subtotal);
+    private decimal Total => Cart.Subtotal - DiscountAmount + ShippingCost;
+
+    private void Add(Product duck)
+    {
+        message = null;
+        try { Cart.Add(duck); }
+        catch (InvalidOperationException e) { message = e.Message; }
+    }
+
+    private void Remove(Product duck) => Cart.Remove(duck);
+
+    private void ApplyCoupon()
+    {
+        coupon = Catalog.Coupons.FirstOrDefault(c => string.Equals(c.Code, couponCode.Trim(), StringComparison.OrdinalIgnoreCase));
+        couponMessage = coupon is null ? "Okänd kupong." : DiscountAmount == 0m ? "Kupongen gäller inte för det här köpet." : "Kupongen är använd.";
+    }
+}

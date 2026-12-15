@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="DuckShop.Tests/DuckShop.Tests.csproj" />
+  <Project Path="DuckShop/DuckShop.csproj" />
+</Solution>
